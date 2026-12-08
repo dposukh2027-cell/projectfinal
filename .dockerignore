@@ -1,0 +1,9 @@
+.env
+.git
+.venv
+__pycache__
+.pytest_cache
+*.py[cod]
+support.db
+logs
+data/recordings.json

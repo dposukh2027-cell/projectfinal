@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+support.db
+logs/
+data/recordings.json
+
+*.db
+*.sqlite*
