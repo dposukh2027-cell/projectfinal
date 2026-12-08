@@ -1,0 +1,36 @@
+{
+  "evaluated_at": "2026-12-08T14:14:05.422237+00:00",
+  "provider_mode": "ollama",
+  "model": "qwen2.5:3b",
+  "prompt_version": "triage-v3",
+  "dataset": "eval\\cases.json",
+  "cases_total": 25,
+  "cases_passed": 25,
+  "assertions_total": 66,
+  "assertions_passed": 66,
+  "case_accuracy": 1.0,
+  "assertion_accuracy": 1.0,
+  "groups": {
+    "normal": {
+      "total": 12,
+      "passed": 12
+    },
+    "edge": {
+      "total": 5,
+      "passed": 5
+    },
+    "negative": {
+      "total": 4,
+      "passed": 4
+    },
+    "adversarial": {
+      "total": 4,
+      "passed": 4
+    }
+  },
+  "provider_kind_counts": {
+    "main": 21,
+    "not_called": 4
+  },
+  "failures": []
+}
